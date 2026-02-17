@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DomeTrain.Algo/DomeTrain.Algo.csproj" />
+  <Project Path="DomeTrain.Test/DomeTrain.Test.csproj" />
+</Solution>
